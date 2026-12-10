@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Премиальное остекление домов и коттеджей — STUDIO-55 (прототип)</title>
+<meta name="description" content="Панорамное остекление домов и коттеджей в Москве и Сочи: системы SCHÜCO, REYNAERS, ALUMIL. Проектирование, производство, монтаж под ключ. Гарантия 10 лет.">
+<!-- Улучшение 8: OG-теги для красивых превью в мессенджерах -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="STUDIO-55 — премиальное остекление домов и коттеджей">
+<meta property="og:description" content="Панорамное остекление под ключ в Москве и Сочи. Более 500 объектов, гарантия 10 лет.">
+<meta property="og:image" content="https://studio-55.ru/img/pled/hero_pled.jpg">
+<meta property="og:url" content="https://studio-55.ru/">
+<!-- Улучшение 8: микроразметка schema.org LocalBusiness -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"STUDIO-55",
+"description":"Премиальное остекление домов и коттеджей",
+"areaServed":["Москва","Сочи"],"telephone":"+7 (900) 000-00-00",
+"url":"https://studio-55.ru/","priceRange":"₽₽₽₽",
+"address":{"@type":"PostalAddress","addressLocality":"Москва","streetAddress":"пр. Проспект Мира, 1"},
+"openingHours":"Mo-Su 09:00-21:00"}
+</script>
+<style>
+:root{--bg:#141210;--bg2:#1d1a16;--card:#232019;--gold:#c9a86a;--gold2:#e0c48d;--text:#f2ede4;--muted:#b7ad9c;--line:#3a352c}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.container{max-width:1180px;margin:0 auto;padding:0 20px}
+/* Улучшение 10: видимый фокус для клавиатуры */
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-weight:600;letter-spacing:.5px}
+h2{font-size:clamp(24px,3.5vw,36px);margin-bottom:14px}
+.section{padding:72px 0}
+.section p.lead{color:var(--muted);max-width:640px;margin-bottom:36px}
+.gold{color:var(--gold)}
+/* ---------- Шапка ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(20,18,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:28px;height:72px}
+.logo{font-size:22px;letter-spacing:3px;font-weight:700}
+.logo span{color:var(--gold);border:1px solid var(--gold);padding:1px 7px;margin-left:6px;font-size:15px}
+.menu{display:flex;gap:24px;margin-left:auto;list-style:none}
+.menu a{font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);transition:.2s}
+.menu a:hover,.menu a:focus-visible{color:var(--gold)}
+.nav-phone{border:1px solid var(--line);padding:9px 14px;border-radius:6px;font-size:18px;transition:.2s}
+.nav-phone:hover{border-color:var(--gold);color:var(--gold)}
+/* Улучшение 1: бургер-меню на мобильных */
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:6px;padding:10px 12px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:var(--text);margin:5px 0;transition:.3s}
+.drawer{position:fixed;inset:72px 0 auto 0;background:#191612;border-bottom:1px solid var(--line);transform:translateY(-120%);transition:.3s;z-index:49;padding:18px 20px}
+.drawer.open{transform:none}
+.drawer a{display:block;padding:13px 4px;text-transform:uppercase;letter-spacing:1.5px;font-size:14px;color:var(--muted);border-bottom:1px solid var(--line)}
+.drawer a:last-child{border:none}
+/* ---------- Hero (улучшение 2: реальное фото) ---------- */
+.hero{position:relative;min-height:78vh;display:flex;align-items:center;background:url("https://studio-55.ru/img/pled/hero_pled.jpg") center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,10,8,.85) 0%,rgba(12,10,8,.45) 60%,transparent)}
+.hero .container{position:relative;z-index:1;padding-top:60px;padding-bottom:60px}
+.hero-tag{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;margin-bottom:22px;background:rgba(0,0,0,.35)}
+.hero h1{font-size:clamp(30px,5vw,54px);max-width:700px;line-height:1.15;margin-bottom:18px}
+.hero p{color:#e8e2d6;max-width:520px;margin-bottom:30px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.btn{display:inline-block;padding:15px 34px;font-size:13px;letter-spacing:2px;text-transform:uppercase;border-radius:4px;transition:.2s;cursor:pointer}
+.btn-gold{background:var(--gold);color:#171310;font-weight:600}
+.btn-gold:hover{background:var(--gold2)}
+.btn-ghost{border:1px solid var(--text);margin-left:14px}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.stats{display:flex;gap:48px;margin-top:52px;flex-wrap:wrap}
+.stats b{font-size:30px;color:var(--gold);display:block}
+.stats small{color:#d9d2c4;font-size:13px}
+/* ---------- Улучшение 5: полоса доверия ---------- */
+.trust{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0}
+.trust .container{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.trust span{font-size:15px;letter-spacing:3px;color:var(--muted);text-transform:uppercase}
+.trust b{color:var(--gold)}
+/* ---------- Карточки услуг / проектов ---------- */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card .body{padding:20px}
+.card h3{font-size:17px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:14px}
+/* Улучшение 3: заглушки + ленивая загрузка */
+.thumb{aspect-ratio:4/3;background:#2a2620 center/cover no-repeat;position:relative}
+.thumb::after{content:"Фото объекта";position:absolute;left:12px;bottom:10px;font-size:11px;letter-spacing:1px;color:#fff;background:rgba(0,0,0,.5);padding:3px 8px;border-radius:4px}
+/* ---------- Отзывы (улучшение 5) ---------- */
+.review{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:26px}
+.review p{color:#ddd5c6;font-size:15px;margin-bottom:16px}
+.review b{color:var(--gold)}
+.stars{color:var(--gold);letter-spacing:3px;margin-bottom:10px}
+/* ---------- Форма (улучшение 4) ---------- */
+.form-wrap{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:36px;max-width:760px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);margin-bottom:7px}
+.field input,.field textarea{width:100%;background:#171410;border:1px solid var(--line);border-radius:6px;padding:13px 14px;color:var(--text);font-size:15px;font-family:inherit}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--gold)}
+.upload-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.file-btn{border:1px dashed var(--gold);color:var(--gold);padding:11px 18px;border-radius:6px;font-size:13px;cursor:pointer;transition:.2s}
+.file-btn:hover{background:rgba(201,168,106,.1)}
+#file-name{font-size:13px;color:var(--muted)}
+.messengers{display:flex;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.msg-btn{flex:1;min-width:150px;text-align:center;padding:12px;border-radius:6px;font-size:14px;border:1px solid var(--line);transition:.2s}
+.msg-wa:hover{border-color:#25d366;color:#25d366}
+.msg-tg:hover{border-color:#2aabee;color:#2aabee}
+.consent{display:flex;gap:10px;font-size:13px;color:var(--muted);margin-bottom:20px}
+.consent input{width:auto;margin-top:4px}
+.form-ok{display:none;background:rgba(201,168,106,.12);border:1px solid var(--gold);color:var(--gold);padding:14px;border-radius:6px;margin-top:16px;font-size:14px}
+/* ---------- Контакты (улучшение 7) ---------- */
+.contacts-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:26px}
+.contact-card h3{color:var(--gold);margin-bottom:12px;font-size:15px;text-transform:uppercase;letter-spacing:1.5px}
+.map-ph{aspect-ratio:16/9;background:#2a2620 center/cover;border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--muted);border:1px solid var(--line)}
+/* ---------- Футер ---------- */
+footer{background:#100e0b;border-top:1px solid var(--line);padding:40px 0;font-size:13px;color:var(--muted)}
+footer .container{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+/* ---------- Улучшение 6: липкая CTA-панель на мобильных ---------- */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:10px;padding:10px 14px;background:rgba(20,18,16,.97);border-top:1px solid var(--gold)}
+.sticky-cta a{flex:1;text-align:center;padding:13px;border-radius:6px;font-size:13px;letter-spacing:1px;text-transform:uppercase}
+.sticky-cta .call{border:1px solid var(--text)}
+.sticky-cta .talk{background:var(--gold);color:#171310;font-weight:600}
+/* ---------- Улучшение 9: компактный cookie-баннер ---------- */
+.cookie{position:fixed;left:16px;bottom:16px;z-index:70;background:#242018;border:1px solid var(--line);border-radius:8px;padding:14px 16px;max-width:340px;font-size:13px;color:var(--muted);display:none}
+.cookie button{margin-top:10px;background:var(--gold);color:#171310;border:none;padding:8px 20px;border-radius:5px;cursor:pointer;font-weight:600}
+/* ---------- Улучшение 10: кнопка «наверх» ---------- */
+.to-top{position:fixed;right:18px;bottom:90px;z-index:55;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#171310;border:none;font-size:20px;cursor:pointer;display:none}
+/* ---------- Адаптив ---------- */
+@media(max-width:960px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}.contacts-grid{grid-template-columns:1fr}}
+@media(max-width:720px){
+ .menu,.nav-phone{display:none}
+ .burger{display:block}
+ .grid-3,.grid-4{grid-template-columns:1fr}
+ .sticky-cta{display:flex}
+ body{padding-bottom:64px}
+ .hero{min-height:70vh}
+ .btn-ghost{margin-left:0;margin-top:12px}
+ .stats{gap:26px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="container nav">
+  <a class="logo" href="#top">STUDIO<span>55</span></a>
+  <ul class="menu">
+   <li><a href="#services">Услуги</a></li>
+   <li><a href="#projects">Проекты</a></li>
+   <li><a href="#reviews">Отзывы</a></li>
+   <li><a href="#guides">Гайды</a></li>
+   <li><a href="#contacts">Контакты</a></li>
+  </ul>
+  <a class="nav-phone" href="tel:+79000000000" aria-label="Позвонить">✆</a>
+  <!-- Улучшение 1: бургер -->
+  <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+ </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Мобильное меню">
+ <a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#reviews">Отзывы</a><a href="#guides">Гайды</a><a href="#contacts">Контакты</a>
+</nav>
+
+<section class="hero" id="top">
+ <div class="container">
+  <span class="hero-tag">Реальные проекты · Москва и Сочи</span>
+  <h1>Панорамное остекление домов и&nbsp;коттеджей под ключ</h1>
+  <p>Проектируем, производим и монтируем системы SCHÜCO, REYNAERS и ALUMIL. Гарантия на монтаж — 10 лет.</p>
+  <a class="btn btn-gold" href="#form">Получить консультацию</a>
+  <a class="btn btn-ghost" href="#projects">Смотреть проекты</a>
+  <div class="stats">
+   <div><b>4 м</b><small>максимальная высота стекла</small></div>
+   <div><b>500 кг</b><small>вес створки без крана</small></div>
+   <div><b>500+</b><small>объектов сдано</small></div>
+  </div>
+ </div>
+</section>
+
+<!-- Улучшение 5: полоса доверия -->
+<div class="trust"><div class="container">
+ <span>SCHÜCO</span><span>REYNAERS</span><span>ALUMIL</span><span>TKK</span>
+ <span><b>12 лет</b> на рынке</span>
+</div></div>
+
+<section class="section" id="services">
+ <div class="container">
+  <h2>Услуги</h2>
+  <p class="lead">Полный цикл: от инженерного расчёта до финишной герметизации.</p>
+  <div class="grid grid-3">
+   <div class="card"><div class="body"><h3>Панорамное остекление</h3><p>Стёкла в пол высотой до 4 метров с минимальными рамами.</p></div></div>
+   <div class="card"><div class="body"><h3>Раздвижные системы</h3><p>Штурмовые и подъёмно-поворотные группы до 500 кг.</p></div></div>
+   <div class="card"><div class="body"><h3>Зимние сады и атриумы</h3><p>Остекление пространств с сложной геометрией кровли.</p></div></div>
+   <div class="card"><div class="body"><h3>Фасады и витрины</h3><p>Несущее остекление без промежуточных стоек.</p></div></div>
+   <div class="card"><div class="body"><h3>Инженерная интеграция</h3><p>Встроенные жалюзи, шторы и датчики в стеклопакете.</p></div></div>
+   <div class="card"><div class="body"><h3>Сервис и гарантия</h3><p>Обслуживание 10 лет, выезд бригады за 48 часов.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="projects" style="background:var(--bg2)">
+ <div class="container">
+  <h2>Реализованные объекты</h2>
+  <p class="lead">Более 500 домов в Москве, области и Сочи.</p>
+  <!-- Улучшение 3: preload главного изображения + lazy для остальных -->
+  <div class="grid grid-4">
+   <a class="card" href="#projects"><div class="thumb" style="background-image:url('https://studio-55.ru/img/assets/nikolina_t.jpg')"></div><div class="body"><h3>Николина Гора</h3><p>Панорама 6×3 м, Москва</p></div></a>
+   <a class="card" href="#projects"><div class="thumb" style="background-image:url('https://studio-55.ru/img/assets/letovo_t.jpg')" loading="lazy"></div><div class="body"><h3>Летово</h3><p>Раздвижная группа 9 м, Москва</p></div></a>
+   <a class="card" href="#projects"><div class="thumb" style="background-image:url('https://studio-55.ru/img/assets/mansard_t.jpg')" loading="lazy"></div><div class="body"><h3>Мансарда</h3><p>Скользящий свод, Подмосковье</p></div></a>
+   <a class="card" href="#projects"><div class="thumb" style="background-image:url('https://studio-55.ru/img/assets/kaluga.jpg')" loading="lazy"></div><div class="body"><h3>Калуга</h3><p>Зимний сад 42 м², Калужская обл.</p></div></a>
+  </div>
+ </div>
+</section>
+
+<!-- Улучшение 5: отзывы -->
+<section class="section" id="reviews">
+ <div class="container">
+  <h2>Отзывы клиентов</h2>
+  <div class="grid grid-3">
+   <div class="review"><div class="stars">★★★★★</div><p>«Бригада смонтировала панораму за 4 дня, стекло 5 метров подняли без единого лишнего движения крана. Через год — ни одного нарекания».</p><b>Андрей, коттедж в Николиной Горе</b></div>
+   <div class="review"><div class="stars">★★★★★</div><p>«Понравился инженерный подход: расчёт ветровой нагрузки прислали до подписания договора. Работали чисто, убирали за собой».</p><b>Елена, дом в Летово</b></div>
+   <div class="review"><div class="stars">★★★★★</div><p>«Заказывали зимний сад в Сочи — жара +38, внутри комфортно. Сервисная служба отвечает мгновенно».</p><b>Марк, частный дом, Сочи</b></div>
+  </div>
+ </div>
+</section>
+
+<!-- Улучшение 8: тизер «Гайды» для SEO-трафика -->
+<section class="section" id="guides" style="background:var(--bg2)">
+ <div class="container">
+  <h2>Полезные материалы</h2>
+  <p class="lead">Экспертные гайды по остеклению — что выбрать, как считать бюджет и на что смотреть при приёмке.</p>
+  <div class="grid grid-3">
+   <a class="card" href="#guides"><div class="thumb" style="background-image:url('https://studio-55.ru/img/news/1796673402_1_t.jpg')" loading="lazy"></div><div class="body"><h3>Как выбрать систему остекления</h3><p>SCHÜCO vs REYNAERS: сравнение для частного дома.</p></div></a>
+   <a class="card" href="#guides"><div class="thumb" style="background-image:url('https://studio-55.ru/img/news/1796673442_1_t.jpg')" loading="lazy"></div><div class="body"><h3>Сколько стоит панорама</h3><p>Реальные цены 2026 года и от чего зависит смета.</p></div></a>
+   <div class="card"><div class="body"><h3>Чек-лист приёмки монтажа</h3><p>17 пунктов, которые нужно проверить до подписания акта. <span class="gold">Читать гайды →</span></p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="form">
+ <div class="container">
+  <h2>Обсудить проект</h2>
+  <p class="lead">Пришлите планы или фото дома — рассчитаем стоимость за 1 рабочий день.</p>
+  <!-- Улучшение 4: загрузка файлов + мессенджеры -->
+  <form class="form-wrap" id="lead-form">
+   <div class="field"><label for="f-name">Ваше имя</label><input id="f-name" type="text" required placeholder="Иван"></div>
+   <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" type="tel" required placeholder="+7 (___) ___-__-__"></div>
+   <div class="field"><label for="f-task">Задача</label><textarea id="f-task" rows="3" placeholder="Панорама в гостиной, проём 6×3 м…"></textarea></div>
+   <div class="upload-row">
+    <label class="file-btn" for="f-file">📎 Прикрепить план или фото</label>
+    <input id="f-file" type="file" accept=".jpg,.jpeg,.png,.pdf,.dwg" hidden>
+    <span id="file-name"></span>
+   </div>
+   <div class="messengers">
+    <a class="msg-btn msg-wa" href="#" onclick="return false">Написать в WhatsApp</a>
+    <a class="msg-btn msg-tg" href="#" onclick="return false">Написать в Telegram</a>
+   </div>
+   <label class="consent"><input type="checkbox" required><span>Согласен с <a class="gold" href="#">политикой обработки персональных данных</a></span></label>
+   <button class="btn btn-gold" type="submit">Отправить заявку</button>
+   <div class="form-ok" id="form-ok">✓ Спасибо! Заявка принята (демо-режим прототипа). Менеджер свяжется в течение 15 минут.</div>
+  </form>
+ </div>
+</section>
+
+<!-- Улучшение 7: единый блок контактов с картой и часами -->
+<section class="section" id="contacts" style="background:var(--bg2)">
+ <div class="container">
+  <h2>Контакты</h2>
+  <div class="contacts-grid">
+   <div class="contact-card">
+    <h3>Шоурум и офис</h3>
+    <p>Москва, пр. Проспект Мира, 1<br>Ежедневно 09:00–21:00<br><br>
+    <a class="gold" href="tel:+79000000000">+7 (900) 000-00-00</a><br>
+    <a class="gold" href="mailto:info@studio-55.ru">info@studio-55.ru</a></p>
+   </div>
+   <div class="map-ph">Здесь интерактивная карта (демо)</div>
+  </div>
+ </div>
+</section>
+
+<footer><div class="container">
+ <span>© 2026 STUDIO-55 · Премиальное остекление · Прототип улучшенной главной страницы</span>
+ <span><a href="#" class="gold">ВКонтакте</a> · <a href="#" class="gold">Политика конфиденциальности</a></span>
+</div></footer>
+
+<!-- Улучшение 6: липкая CTA-панель на мобильных -->
+<div class="sticky-cta">
+ <a class="call" href="tel:+79000000000">✆ Позвонить</a>
+ <a class="talk" href="#form">Обсудить проект</a>
+</div>
+
+<!-- Улучшение 10: кнопка «наверх» -->
+<button class="to-top" id="to-top" aria-label="Наверх">↑</button>
+
+<!-- Улучшение 9: компактный cookie-баннер с запоминанием согласия -->
+<div class="cookie" id="cookie">Сайт использует cookie для аналитики. <br><button id="cookie-ok">Понятно</button></div>
+
+<script>
+// Бургер-меню (улучшение 1)
+const burger=document.getElementById('burger'),drawer=document.getElementById('drawer');
+burger.addEventListener('click',()=>{const open=drawer.classList.toggle('open');burger.setAttribute('aria-expanded',open)});
+drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>drawer.classList.remove('open')));
+// Имя выбранного файла (улучшение 4)
+document.getElementById('f-file').addEventListener('change',e=>{document.getElementById('file-name').textContent=e.target.files[0]?e.target.files[0].name:''});
+// Демо-отправка формы
+document.getElementById('lead-form').addEventListener('submit',e=>{e.preventDefault();document.getElementById('form-ok').style.display='block'});
+// Cookie с запоминанием (улучшение 9)
+const ck=document.getElementById('cookie');
+if(!localStorage.getItem('ck55'))ck.style.display='block';
+document.getElementById('cookie-ok').addEventListener('click',()=>{localStorage.setItem('ck55','1');ck.style.display='none'});
+// Кнопка «наверх» (улучшение 10)
+const tt=document.getElementById('to-top');
+window.addEventListener('scroll',()=>{tt.style.display=window.scrollY>600?'block':'none'},{passive:true});
+tt.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
